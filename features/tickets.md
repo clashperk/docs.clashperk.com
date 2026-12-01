@@ -98,6 +98,8 @@ Discord categories the ticket channel is moved to as its status changes. A close
 
 > A Discord category holds at most 50 channels. When the open category is full, new tickets can't be created and the member sees an error.
 
+> ClashPerk needs **View Channel**, **Manage Channels** and **Manage Permissions** in the open category, along with the permissions it gives itself in each ticket. If one is missing, the member is told which permission and which category, so they can pass it on to staff.
+
 #### Channel Naming
 
 Controls what the ticket channel is called. Available tokens:
