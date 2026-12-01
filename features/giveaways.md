@@ -25,7 +25,7 @@ ClashPerk shows you a preview that only you can see. Click **Post giveaway** to 
 
 Click **Edit message** in the preview to change the message's **Heading** and **Description**. The description can use Discord Markdown, up to 1000 characters. Leave a field empty to keep the default ("🎉 Giveaway · prize" and "Click the button below to enter. Good luck!"). The winners, end time, entry rules and Enter button always show.
 
-The **Announcement** field adds a line of text above the giveaway, such as "Hey @Giveaways, a new giveaway is live!". It uses Discord Markdown, up to 1000 characters. Write `@` and a role's name to ping that role, or `@everyone` or `@here`. The pings go out once, when the giveaway is posted. Editing the announcement later changes the text without pinging again.
+The **Announcement** field adds text above the giveaway, such as "Hey @Giveaways, a new giveaway is live!". It uses Discord Markdown, up to 1000 characters. Role mentions, `@everyone` and `@here` in it ping once, when the giveaway is posted. Editing the announcement later changes the text without pinging again.
 
 | Option | Description |
 |---|---|
