@@ -208,6 +208,8 @@
 * [ClashPerk Dashboard](https://app.clashperk.com)
 * [Clash of Clans Wiki](https://wiki.clashperk.com)
 * [Support Discord](https://discord.clashperk.com)
+* [ClashPerk on Reddit](https://www.reddit.com/r/clashperk/)
+* [ClashPerk on X](https://x.com/clashperk)
 * [Status Page](https://status.clashperk.com)
 
 ## Policies
