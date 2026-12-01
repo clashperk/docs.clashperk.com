@@ -141,4 +141,4 @@ ClashPerk will set up your custom bot within a few minutes. Once deployed, your 
 
 <figure><img src="../.gitbook/assets/Step 16.png" alt="ClashPerk confirming the custom bot is set up and deployed, with the new bot online in the member list"><figcaption><p>Step 16 — Your custom bot is now online</p></figcaption></figure>
 
-Finally, invite your custom bot to our emoji servers so it can display game icons properly. Join our [support server](https://discord.gg/ppuppun) to get the invite links to the emoji servers.
+Finally, invite your custom bot to our emoji servers so it can display game icons properly. Join our [support server](https://discord.clashperk.com) to get the invite links to the emoji servers.

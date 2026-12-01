@@ -23,6 +23,6 @@ Welcome to ClashPerk! These terms of service ("Terms") govern your use of the Cl
 5. **Termination**
    * ClashPerk may terminate or suspend your access to the Bot immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach these Terms.
 6. **Contact Us**
-   * If you have any questions about these Terms, please contact us at [discord.gg/ppuppun](https://discord.gg/ppuppun)
+   * If you have any questions about these Terms, please contact us at [discord.clashperk.com](https://discord.clashperk.com)
 
 By using the ClashPerk Discord bot, you agree to these Terms.
