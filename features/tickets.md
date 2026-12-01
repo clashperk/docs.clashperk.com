@@ -203,6 +203,8 @@ Add extra utility buttons to the panel post alongside the Create Ticket button. 
 
 Run it in the channel where the panel should appear — it posts the panel embed and button there. Run it again any time to refresh the panel message after making changes.
 
+You can also post from the [web dashboard](https://app.clashperk.com). Open the panel on the Tickets page, save your changes, then click **Post** and pick a channel. ClashPerk posts it within a few seconds and links to the message. It needs **View Channel**, **Send Messages** and **Embed Links** in that channel.
+
 ***
 
 ## Managing Tickets
