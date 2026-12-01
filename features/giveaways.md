@@ -25,6 +25,8 @@ ClashPerk shows you a preview that only you can see. Click **Post giveaway** to 
 
 Click **Edit message** in the preview to change the message's **Heading** and **Description**. The description can use Discord Markdown, up to 1000 characters. Leave a field empty to keep the default ("🎉 Giveaway · prize" and "Click the button below to enter. Good luck!"). The winners, end time, entry rules and Enter button always show.
 
+The **Announcement** field adds a line of text above the giveaway, such as "Hey @Giveaways, a new giveaway is live!". It uses Discord Markdown, up to 1000 characters. Write `@` and a role's name to ping that role, or `@everyone` or `@here`. The pings go out once, when the giveaway is posted. Editing the announcement later changes the text without pinging again.
+
 | Option | Description |
 |---|---|
 | **prize** | What members can win (max 256 chars) |
@@ -37,11 +39,11 @@ Click **Edit message** in the preview to change the message's **Heading** and **
 
 ### On the Dashboard
 
-Open **Giveaways** on the [web dashboard](https://app.clashperk.com) and click **New giveaway**. The form has the same settings, with an exact end date and time. For the banner, upload a PNG, JPEG, GIF or WebP up to 8 MB. A live preview shows how the message will look in Discord.
+Open **Giveaways** on the [web dashboard](https://app.clashperk.com) and click **New giveaway**. The form has the same settings, with an exact end date and time. For the banner, upload a PNG, JPEG, GIF or WebP up to 8 MB. In the **Announcement** field, type `@` to pick a role to ping. A live preview shows how the message will look in Discord.
 
 The dashboard also lists every giveaway on your server, with its entrants and winners, and lets you end, reroll or cancel it. A Boosted or Restricted giveaway's page lists the clans that count.
 
-To change a running giveaway, open it and click **Edit**. You can change the prize, the winners, the end time, the heading, the description, the banner, the clans that count and the boost. The mode and channel can't change. ClashPerk updates the message in Discord within a few seconds.
+To change a running giveaway, open it and click **Edit**. You can change the prize, the winners, the end time, the heading, the description, the announcement, the banner, the clans that count and the boost. The mode and channel can't change. ClashPerk updates the message in Discord within a few seconds.
 
 ***
 
@@ -82,7 +84,7 @@ If a Restricted giveaway turns someone away, ClashPerk tells them privately and 
 
 ## Ending and Rerolling
 
-When the time runs out, ClashPerk draws the winners, updates the message and announces them in the channel. A winner can't be drawn twice in the same draw.
+When the time runs out, ClashPerk draws the winners, updates the message and announces them in the channel. The message keeps your heading, description, announcement and banner, and shows the winners under them. A winner can't be drawn twice in the same draw.
 
 | Command | What it does |
 |---|---|
