@@ -25,6 +25,14 @@ ClashPerk shows you a preview that only you can see. Click **Post giveaway** to 
 
 Click **Edit message** in the preview to change the message's **Heading** and **Description**. The description can use Discord Markdown, up to 1000 characters. Leave a field empty to keep the default ("🎉 Giveaway · prize" and "Click the button below to enter. Good luck!"). The winners, end time, entry rules and Enter button always show.
 
+### Announcement and Pings
+
+**Edit message** also has an **Announcement**: text shown above the giveaway, such as "Hey @Giveaways, a new giveaway is live!". Mention a role in it to ping that role. On the dashboard, type **@** and pick the role. In Discord, write it as `<@&role ID>`. The ping goes out once, when the giveaway is posted. Later edits don't ping again, and the heading and description never ping.
+
+{% hint style="warning" %}
+Discord only pings a role ClashPerk is allowed to mention. Turn on **Allow anyone to @mention this role** for the role in **Server Settings → Roles**, or give ClashPerk **Mention @everyone, @here and All Roles** in the giveaway's channel. @everyone and @here always need that permission. The preview warns you when a ping won't go out.
+{% endhint %}
+
 | Option | Description |
 |---|---|
 | **prize** | What members can win (max 256 chars) |
