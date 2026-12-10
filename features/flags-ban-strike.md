@@ -20,6 +20,8 @@ When a banned player joins your clan or family, the bot can notify you in the Fl
 
 <mark style="color:blue;">**/setup server-logs**</mark> `[Flag Alert Log]`
 
+You can also set it up at the top of **Flags** on the [web dashboard](https://app.clashperk.com/flags), with a role to ping, or the leader and co-leader roles of the clan the player joined.
+
 ***
 
 ## Strike
@@ -37,3 +39,55 @@ These options work on any flag type (`/flag create`):
 * **flag\_expiry\_days** - Number of days after which the flag automatically expires. Applies to both bans and strikes (most useful for strikes).
 * **flag\_impact** - The weight/severity of the flag.
 * **dm\_user** - Whether to DM the player when the flag is added.
+
+***
+
+## On the Dashboard
+
+Open **Flags** on the [web dashboard](https://app.clashperk.com/flags) to see every active ban and strike on your server, add flags and remove them. Strikes are grouped by player, with their total points. The top of the page holds the Flag Alert Log and the New Flags Log.
+
+***
+
+## New Flags Log
+
+The New Flags Log posts every new ban or strike in a channel and mentions the player's linked Discord account, so they get a ping. It covers flags from `/flag create`, from the dashboard and from [auto strikes](#auto-strikes). Players without a linked account are listed by name.
+
+Flags added together share one message: one `/flag create` with several players, one save on the dashboard, or every strike a rule adds after one war or raid weekend.
+
+Set it up under **New flags** on **Server logs** or at the top of **Flags** on the [web dashboard](https://app.clashperk.com/flags). It's set up on the dashboard only.
+
+***
+
+## Auto Strikes
+
+Auto strikes add strikes or bans for you when a war, raid weekend or Clan Games ends. Open **Flags** on the [web dashboard](https://app.clashperk.com/flags), go to **Auto strikes** and click **New rule**, or start from one of the common rules.
+
+| Check | When | Who gets flagged |
+| --- | --- | --- |
+| **War attacks** | When a war ends | Members in the war who missed at least the number of attacks you pick (1 or 2) |
+| **CWL attacks** | When each CWL round ends | Members in the round who didn't attack |
+| **Raid attacks** | Within 2 hours after a raid weekend ends | Clan members with fewer raid attacks than the number you pick. Members who didn't raid count as 0 |
+| **Clan Games** | 2 hours after Clan Games end | Clan members with fewer points than the number you pick, counting only points earned in that clan |
+
+Each rule also picks:
+
+* **Clans** - all of your server's clans, or some of them.
+* **Strike or ban**, and for strikes, how many **points** each one is worth.
+* **Per missed attack** (war strikes) - missing both attacks counts twice.
+* **Expires after** - days until the flag expires. Leave it empty for flags that never expire.
+* **Reason** - saved on each flag. The flag also records which war, raid weekend or Clan Games it came from.
+* **DM the player** - players with a linked account get a direct message.
+* **Never strike** - players this rule leaves out.
+
+Turn a rule off with its switch to pause it, or use its menu to edit or delete it. Deleting a rule keeps the flags it already added.
+
+### Good to know
+
+* A rule starts with the next event. Turning a rule on, or back on, never adds flags for wars or raids that already ended.
+* Each event counts once. A rule never flags a player twice for the same war, raid weekend or Clan Games.
+* Two rules can't overlap: a rule can't check the same thing, add the same flag type and cover the same clan as another. Edit the existing rule instead.
+* A server can have up to 10 rules. Auto strikes count toward the server's active flags, like any other flag. Once the server reaches its flag limit, rules stop adding flags.
+* Raids and Clan Games are checked against the clan's members when they end, so a player who joined late is checked too. Add them to **Never strike** if that's not fair.
+* A raid weekend where nobody in the clan raided is skipped.
+* Auto strikes show where they came from, such as "Auto: Missed 2 war attacks against Iron Wolves", in `/flag list` and on the dashboard.
+
