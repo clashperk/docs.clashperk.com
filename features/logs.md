@@ -259,7 +259,8 @@ Server logs track ClashPerk's own actions on your Discord server rather than in-
 
 | Log | Posts when |
 | --- | --- |
-| **Flag Alert Log** | A flagged player (ban/strike) joins one of your clans. See [Flags (Ban/Strike)](flags-ban-strike.md). |
+| **Flag Alert Log** | A banned player joins one of your clans. See [Flags (Ban/Strike)](flags-ban-strike.md). |
+| **New Flags Log** | A ban or strike is added, mentioning the player. Set it up on the [web dashboard](https://app.clashperk.com/server-logs). See [Flags (Ban/Strike)](flags-ban-strike.md#new-flags-log). |
 | **Roster Change Log** | A member is added to or removed from a [roster](rosters/README.md). |
 | **Maintenance Break Log** | The Clash of Clans API enters or leaves a maintenance break. |
 | **Welcome Log** | A new member is welcomed after linking their account. |
