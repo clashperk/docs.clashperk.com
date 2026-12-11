@@ -155,6 +155,8 @@ Send events to specific channels for record-keeping.
 | **Status change** | A ticket is opened, closed, put to sleep, reopened, claimed, or unclaimed |
 | **Ticket close** | Staff close a ticket (transcript attached, see [Transcripts](#transcripts)) |
 
+Log messages mention members without pinging them. To log only new tickets, set the **Status change** channel and leave **Button click** empty. A button click is logged even when the member doesn't finish opening the ticket.
+
 #### Transcripts
 
 When a ticket closes, ClashPerk posts its transcript to the **Ticket close** log channel as two files:
