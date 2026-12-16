@@ -80,6 +80,15 @@ Flags added together share one message: one `/flag create` with several players,
 
 Set it up under **New flags** on **Server logs** or at the top of **Flags** on the [web dashboard](https://app.clashperk.com/flags). It's set up on the dashboard only.
 
+### Ping a Role at Strike Points
+
+The New Flags Log can also ping a role when a player's strikes add up to a number of points, for example a "3 strikes" rule. When you set it up, pick a role under **Ping a role at strike points** and enter the points.
+
+* The role is pinged in the same message as the strike that got the player there, with each player's new total.
+* A player is pinged once, when they reach the number. Later strikes don't ping again. If their strikes expire or are removed and they reach it again, it pings again.
+* Only active strikes count, with their points (`flag_impact`). Bans don't count.
+* It works for strikes from `/flag create`, the dashboard and auto strikes.
+
 ***
 
 ## Auto Strikes
