@@ -37,14 +37,38 @@ A strike is a soft warning — a milder penalty than a ban. It serves as a notif
 These options work on any flag type (`/flag create`):
 
 * **flag\_expiry\_days** - Number of days after which the flag automatically expires. Applies to both bans and strikes (most useful for strikes).
-* **flag\_impact** - The weight/severity of the flag.
+* **flag\_impact** - How many points the flag counts as, from 1 to 100. A player's points add up across their strikes.
 * **dm\_user** - Whether to DM the player when the flag is added.
+
+***
+
+## List, Edit and Remove Flags
+
+<mark style="color:blue;">**/flag list**</mark> `[FLAG_TYPE]` `[PLAYER?]` `[CLANS?]`
+
+`/flag list` shows each flag with its ID (like `A1B2C`) and its points, and each player's total points. The dashboard shows the same IDs.
+
+<mark style="color:blue;">**/flag edit**</mark> `[FLAG_TYPE]` `[PLAYER]` `[FLAG_REF]` `[REASON?]` `[FLAG_IMPACT?]` `[FLAG_EXPIRY_DAYS?]`
+
+Changes an active flag. Pick the player, then the flag from the list or type its ID. Change any of these:
+
+* **reason** - the new reason.
+* **flag\_impact** - the new number of points.
+* **flag\_expiry\_days** - days from today until the flag expires. Use `0` for a flag that never expires.
+
+Options you leave out stay as they were. An auto strike keeps the war, raid weekend or Clan Games it came from, so its rule won't add it again.
+
+<mark style="color:blue;">**/flag delete**</mark> `[FLAG_TYPE]` `[PLAYER]` `[FLAG_REF]`
+
+Removes a flag. Pick it from the list or type its ID, or pick **All Flags** to remove every flag of that type on the player.
+
+Only active flags can be edited or removed. Expired flags drop off on their own.
 
 ***
 
 ## On the Dashboard
 
-Open **Flags** on the [web dashboard](https://app.clashperk.com/flags) to see every active ban and strike on your server, add flags and remove them. Strikes are grouped by player, with their total points. The top of the page holds the Flag Alert Log and the New Flags Log.
+Open **Flags** on the [web dashboard](https://app.clashperk.com/flags) to see every active ban and strike on your server, with each flag's ID. Add flags, or use a flag's menu to edit its reason, points and expiry, or to remove it. Strikes are grouped by player, with their total points. The top of the page holds the Flag Alert Log and the New Flags Log.
 
 ***
 
