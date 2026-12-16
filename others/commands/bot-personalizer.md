@@ -1,10 +1,10 @@
 ---
-description: "Build your own Discord bot! Options for /bot-personalizer in ClashPerk, the Clash of Clans bot for Discord."
+description: "Change ClashPerk's avatar and nickname in your server. Options for /bot-personalizer in ClashPerk, the Clash of Clans bot for Discord."
 ---
 
 # /bot-personalizer
 
-Build your own Discord bot!
+Change ClashPerk's avatar and nickname in your server.
 
 {% hint style="info" %}
 For setup steps and examples, read [Custom Bot Name and Avatar](../../features/bot-personalizer.md).
@@ -14,5 +14,5 @@ For setup steps and examples, read [Custom Bot Name and Avatar](../../features/b
 
 | Name | Type | Description |
 |------|------|-------------|
-| `opt_out` | True or False | Opt-out from the custom bot and delete related services. |
+| `opt_out` | True or False | Remove the custom avatar and nickname, or delete your custom bot. |
 

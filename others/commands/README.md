@@ -40,7 +40,7 @@ ClashPerk works through Discord slash commands. Type `/` in a channel ClashPerk 
 | [/army](army.md) | Parse an army composition link. |
 | [/attacks](attacks.md) | Displays attack and defense info of clan members. |
 | [/boosts](boosts.md) | Displays active super troops of clan members. |
-| [/bot-personalizer](bot-personalizer.md) | Build your own Discord bot! |
+| [/bot-personalizer](bot-personalizer.md) | Change ClashPerk's avatar and nickname in your server. |
 | [/clan](clan.md) | Shows comprehensive overview of a clan. |
 | [/clan-games](clan-games.md) | Clan games scoreboard of clan members. |
 | [/clans](clans.md) | Show all linked clans. |
