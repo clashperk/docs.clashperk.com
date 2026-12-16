@@ -10,7 +10,7 @@ icon: user-robot-xmarks
 Give your bot a unique identity that matches your server's theme. You can either go for a **simple setup** (just change the avatar and nickname — no technical steps required) or a **full custom bot setup** using your own Discord bot token.
 
 {% hint style="info" %}
-**Subscription Required:** This feature requires an active [Gold tier Patreon subscription](https://www.patreon.com/clashperk) or a [Lifetime subscription](https://buymeacoffee.com/clashperk).
+**Subscription Required:** Quick Customize needs an active [Gold tier Patreon subscription](https://www.patreon.com/clashperk) or a [Lifetime subscription](https://buymeacoffee.com/clashperk).
 {% endhint %}
 
 ***
@@ -31,6 +31,10 @@ This approach keeps things simple — no bot token, no emoji servers, and no tec
 ***
 
 ## Full Custom Bot Setup (Token Required)
+
+{% hint style="warning" %}
+**No longer offered to new members.** The full custom bot setup is only open to members who already have it. New Gold and Lifetime members can use Quick Customize.
+{% endhint %}
 
 For a completely branded experience — your own bot name, avatar, and presence — you can connect a custom Discord bot using a token. This setup also requires inviting your bot to our 14 custom emoji servers so that game icons display correctly.
 
