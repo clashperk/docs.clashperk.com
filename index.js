@@ -18,7 +18,7 @@ const GROUPS = {
   category: "Group the clans linked to your server into named categories.",
   cwl: "Clan War League stats for your clan: lineups, attacks, stars, rounds and group standings.",
   export: "Export clan, war, CWL, capital and roster stats to a spreadsheet.",
-  flag: "Mark players as banned or flagged, and list or remove those flags.",
+  flag: "Mark players as banned or flagged, and list, edit or remove those flags.",
   giveaway: "Run giveaways with an Enter button, then draw, reroll or cancel them.",
   layout: "Post village layouts to share them, and choose how layout posts work on your server.",
   leaderboard: "Top clan, player and clan capital leaderboards.",
