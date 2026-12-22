@@ -18,7 +18,7 @@ ClashPerk works through Discord slash commands. Type `/` in a channel ClashPerk 
 | [/category](category/README.md) | Group the clans linked to your server into named categories. |
 | [/cwl](cwl/README.md) | Clan War League stats for your clan: lineups, attacks, stars, rounds and group standings. |
 | [/export](export/README.md) | Export clan, war, CWL, capital and roster stats to a spreadsheet. |
-| [/flag](flag/README.md) | Mark players as banned or flagged, and list or remove those flags. |
+| [/flag](flag/README.md) | Mark players as banned or flagged, and list, edit or remove those flags. |
 | [/giveaway](giveaway/README.md) | Run giveaways with an Enter button, then draw, reroll or cancel them. |
 | [/layout](layout/README.md) | Post village layouts to share them, and choose how layout posts work on your server. |
 | [/leaderboard](leaderboard/README.md) | Top clan, player and clan capital leaderboards. |
@@ -40,7 +40,7 @@ ClashPerk works through Discord slash commands. Type `/` in a channel ClashPerk 
 | [/army](army.md) | Parse an army composition link. |
 | [/attacks](attacks.md) | Displays attack and defense info of clan members. |
 | [/boosts](boosts.md) | Displays active super troops of clan members. |
-| [/bot-personalizer](bot-personalizer.md) | Change ClashPerk's avatar and nickname in your server. |
+| [/bot-personalizer](bot-personalizer.md) | Change ClashPerk's avatar, nickname, banner and bio in your server. |
 | [/clan](clan.md) | Shows comprehensive overview of a clan. |
 | [/clan-games](clan-games.md) | Clan games scoreboard of clan members. |
 | [/clans](clans.md) | Show all linked clans. |
@@ -51,7 +51,7 @@ ClashPerk works through Discord slash commands. Type `/` in a channel ClashPerk 
 | [/events](events.md) | Shows the next in-game events. |
 | [/help](help.md) | Get a list of commands or info about a specific command. |
 | [/history](history.md) | Clan Games, Capital Raids, Donations, and CWL attacks history. |
-| [/invite](invite.md) | Get the bot invite and support server link. |
+| [/invite](invite.md) | Get the bot invite and Support Discord link. |
 | [/lastseen](lastseen.md) | The last seen time and activities of clan members. |
 | [/lineup](lineup.md) | Displays war line-up of a clan. |
 | [/members](members.md) | Get a clan member list with heroes, trophies, war preferences and much more. |

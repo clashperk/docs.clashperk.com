@@ -11,7 +11,7 @@ Shows information about capital raids.
 | Name | Type | Description |
 |------|------|-------------|
 | `clans` | Text | Clan tag or name or alias. |
-| `week` | Text | Retrieve data for the specified raid weekend.<details><summary>View Options</summary>`13 Nov, 2026`, `06 Nov, 2026`, `30 Oct, 2026`, `23 Oct, 2026`, `16 Oct, 2026`, `09 Oct, 2026`</details> |
+| `week` | Text | Retrieve data for the specified raid weekend.<details><summary>View Options</summary>`18 Dec, 2026`, `11 Dec, 2026`, `04 Dec, 2026`, `27 Nov, 2026`, `20 Nov, 2026`, `13 Nov, 2026`</details> |
 
 ## Related commands
 

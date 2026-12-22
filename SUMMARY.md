@@ -101,6 +101,7 @@
   * [/flag](others/commands/flag/README.md)
     * [/flag create](others/commands/flag/create.md)
     * [/flag delete](others/commands/flag/delete.md)
+    * [/flag edit](others/commands/flag/edit.md)
     * [/flag list](others/commands/flag/list.md)
   * [/giveaway](others/commands/giveaway/README.md)
     * [/giveaway cancel](others/commands/giveaway/cancel.md)

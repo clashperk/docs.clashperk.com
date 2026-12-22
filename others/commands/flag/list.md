@@ -22,4 +22,5 @@ For setup steps and examples, read [Flags (Ban/Strike)](../../../features/flags-
 
 * [/flag create](create.md): Create a player flag to mark the player as banned or flagged.
 * [/flag delete](delete.md): Delete a player flag.
+* [/flag edit](edit.md): Change a flag's reason, points or expiry.
 

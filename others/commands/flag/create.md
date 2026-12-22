@@ -24,5 +24,6 @@ For setup steps and examples, read [Flags (Ban/Strike)](../../../features/flags-
 ## Related commands
 
 * [/flag delete](delete.md): Delete a player flag.
+* [/flag edit](edit.md): Change a flag's reason, points or expiry.
 * [/flag list](list.md): List all player flags.
 

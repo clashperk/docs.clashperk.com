@@ -12,7 +12,7 @@ Export missed attack history.
 |------|------|-------------|
 | `clans` | Text | Clan tags or aliases to filter clans. |
 | `war_type` | Text | Regular, CWL or Friendly Wars (defaults to Regular)<details><summary>View Options</summary>`Regular`, `CWL`, `Friendly`, `Regular and CWL`</details> |
-| `season` | Text | Retrieve data since the specified season.<details><summary>View Options</summary>`Since Nov 2026`, `Since Oct 2026`, `Since Sep 2026`, `Since Aug 2026`, `Since Jul 2026`, `Since Jun 2026`, `Since May 2026`, `Since Apr 2026`, `Since Mar 2026`, `Since Feb 2026`, `Since Jan 2026`, `Since Dec 2025`, `Since Nov 2025`, `Since Oct 2025`, `Since Sep 2025`, `Since Aug 2025`, `Since Jul 2025`, `Since Jun 2025`</details> |
+| `season` | Text | Retrieve data since the specified season.<details><summary>View Options</summary>`Since Dec 2026`, `Since Nov 2026`, `Since Oct 2026`, `Since Sep 2026`, `Since Aug 2026`, `Since Jul 2026`, `Since Jun 2026`, `Since May 2026`, `Since Apr 2026`, `Since Mar 2026`, `Since Feb 2026`, `Since Jan 2026`, `Since Dec 2025`, `Since Nov 2025`, `Since Oct 2025`, `Since Sep 2025`, `Since Aug 2025`, `Since Jul 2025`</details> |
 | `limit` | Whole number | Number of wars (Default: 25) |
 
 ## Related commands

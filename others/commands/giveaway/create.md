@@ -19,8 +19,7 @@ For setup steps and examples, read [Giveaways](../../../features/giveaways.md).
 | `winners` | Whole number | How many winners to draw. Default 1. |
 | `channel` | Channel | Where to post it. Defaults to this channel. |
 | `mode` | Text | Who can enter and how odds work. Default open.<details><summary>View Options</summary>`Open — everyone, equal odds`, `Boosted — clan members get better odds`, `Restricted — clan members only`</details> |
-| `clan` | Text | For boosted or restricted: limit to one clan. Defaults to all server clans. |
-| `boost_factor` | Whole number | For boosted mode: how many times the odds for clan members. Default 2. |
+| `boost_factor` | Whole number | Boosted mode only. Tickets each clan member gets, everyone else gets 1. Default 2. |
 | `image` | File | A banner image to show in the giveaway. |
 
 ## Related commands
