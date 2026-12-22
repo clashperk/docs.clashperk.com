@@ -8,7 +8,7 @@ By using the API you agree to these rules, the [Terms of Service](https://clashp
 
 ### Access
 
-* Access is by approval. Ask in the [support server](https://discord.clashperk.com) and tell us what you're building, which data you need and for which Discord servers.
+* Access is by approval. Ask in the [Support Discord](https://discord.clashperk.com) and tell us what you're building, which data you need and for which Discord servers.
 * We don't give access for data you can get from the official Clash of Clans API. Use that API directly at [developer.clashofclans.com](https://developer.clashofclans.com).
 * Your access covers only the data and the Discord servers your project needs. Ask again if your project grows.
 * One account per person or project. Don't share your passkey with another project.
@@ -17,7 +17,7 @@ By using the API you agree to these rules, the [Terms of Service](https://clashp
 
 * Keep your passkey and access tokens secret. Never put them in a public repository, a website's code, a mobile app or a Discord message.
 * Call the API from your own server, not from a browser or an app that users can open up.
-* If a passkey or token leaks, tell us right away in the support server and we'll replace it.
+* If a passkey or token leaks, tell us right away in the Support Discord and we'll replace it.
 
 ### Rate limits and caching
 
@@ -53,11 +53,11 @@ Linked accounts connect a Discord user to their Clash of Clans accounts.
 * Linking accounts or changing anything for a user without their permission.
 * Pretending to be ClashPerk, another user or another project.
 * Getting around rate limits or permissions.
-* Testing our security without written permission. If you find a problem, tell us privately in the support server.
+* Testing our security without written permission. If you find a problem, tell us privately in the Support Discord.
 
 ### Changes and support
 
-* We announce breaking changes and changes to these rules in the support server.
+* We announce breaking changes and changes to these rules in the Support Discord.
 * There is no uptime guarantee. See [status.clashperk.com](https://status.clashperk.com) for outages.
 
 ### Enforcement
