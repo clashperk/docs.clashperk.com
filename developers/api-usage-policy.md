@@ -2,13 +2,14 @@
 description: The rules for everyone who uses the ClashPerk API.
 ---
 
-# API usage policy
+# API Usage Policy
 
 By using the API you agree to these rules, the [Terms of Service](https://clashperk.com/terms) and the [Privacy Policy](https://clashperk.com/privacy).
 
 ### Access
 
 * Access is by approval. Ask in the [support server](https://discord.clashperk.com) and tell us what you're building, which data you need and for which Discord servers.
+* We don't give access for data you can get from the official Clash of Clans API. Use that API directly at [developer.clashofclans.com](https://developer.clashofclans.com).
 * Your access covers only the data and the Discord servers your project needs. Ask again if your project grows.
 * One account per person or project. Don't share your passkey with another project.
 
