@@ -21,7 +21,7 @@
 ## Resources
 
 * [Swagger](https://api.clashperk.com/docs)
-* [Status Page](https://status.clashperk.com)
+* [ClashPerk Status](https://status.clashperk.com)
 * [Support Discord](https://discord.clashperk.com)
 * [Clash of Clans API](https://developer.clashofclans.com)
 * [Terms of Service](https://clashperk.com/terms)
