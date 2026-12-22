@@ -17,3 +17,12 @@
         kind: openapi
         spec: clashperk
   ```
+
+## Resources
+
+* [Swagger](https://api.clashperk.com/docs)
+* [Status Page](https://status.clashperk.com)
+* [Support Discord](https://discord.clashperk.com)
+* [Clash of Clans API](https://developer.clashofclans.com)
+* [Terms of Service](https://clashperk.com/terms)
+* [Privacy Policy](https://clashperk.com/privacy)

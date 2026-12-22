@@ -13,7 +13,7 @@ description: >-
 https://api.clashperk.com/v1
 ```
 
-`/v1` is stable. `/v2` is unstable and can change without notice. We announce breaking changes to `/v1` in the [support server](https://discord.clashperk.com).
+We announce breaking changes in the [support server](https://discord.clashperk.com).
 
 ### Get access
 
