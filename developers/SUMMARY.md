@@ -6,11 +6,11 @@
 ## API reference <a href="#api" id="api"></a>
 
 * ```yaml
-  props:
-    models: true
-    downloadLink: true
-    grouping: by-tag
   type: builtin:openapi
+  props:
+    models: false
+    downloadLink: false
+    grouping: by-tag
   dependencies:
     spec:
       ref:
