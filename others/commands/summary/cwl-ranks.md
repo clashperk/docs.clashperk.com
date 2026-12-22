@@ -10,7 +10,7 @@ Shows a summary of CWL ranks.
 
 | Name | Type | Description |
 |------|------|-------------|
-| `season` | Text | Retrieve data for the specified season.<details><summary>View Options</summary>`Nov 2026`, `Oct 2026`, `Sep 2026`, `Aug 2026`, `Jul 2026`, `Jun 16, 2026`, `Jun 2026`, `May 2026`, `Apr 2026`, `Mar 2026`, `Feb 2026`, `Jan 2026`, `Dec 2025`</details> |
+| `season` | Text | Retrieve data for the specified season.<details><summary>View Options</summary>`Dec 2026`, `Nov 2026`, `Oct 2026`, `Sep 2026`, `Aug 2026`, `Jul 2026`, `Jun 16, 2026`, `Jun 2026`, `May 2026`, `Apr 2026`, `Mar 2026`, `Feb 2026`, `Jan 2026`</details> |
 | `clans` | Text | Clan tag or name or alias. |
 
 ## Related commands

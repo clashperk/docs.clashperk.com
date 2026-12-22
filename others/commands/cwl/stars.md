@@ -11,7 +11,7 @@ Shows CWL member ranking by stars.
 | Name | Type | Description |
 |------|------|-------------|
 | `clan` | Text | Clan tag or name or alias. |
-| `season` | Text | CWL season<details><summary>View Options</summary>`Nov 2026`, `Oct 2026`, `Sep 2026`, `Aug 2026`, `Jul 2026`, `Jun 16, 2026`, `Jun 2026`, `May 2026`, `Apr 2026`, `Mar 2026`, `Feb 2026`, `Jan 2026`, `Dec 2025`</details> |
+| `season` | Text | CWL season<details><summary>View Options</summary>`Dec 2026`, `Nov 2026`, `Oct 2026`, `Sep 2026`, `Aug 2026`, `Jul 2026`, `Jun 16, 2026`, `Jun 2026`, `May 2026`, `Apr 2026`, `Mar 2026`, `Feb 2026`, `Jan 2026`</details> |
 | `user` | User | Clan by @user mention or ID. |
 
 ## Related commands
