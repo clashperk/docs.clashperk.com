@@ -57,8 +57,7 @@ Linked accounts connect a Discord user to their Clash of Clans accounts.
 
 ### Changes and support
 
-* `/v1` is stable. `/v2` is unstable and can change without notice.
-* We announce breaking changes to `/v1` and changes to these rules in the support server.
+* We announce breaking changes and changes to these rules in the support server.
 * There is no uptime guarantee. See [status.clashperk.com](https://status.clashperk.com) for outages.
 
 ### Enforcement
