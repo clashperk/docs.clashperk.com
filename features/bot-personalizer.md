@@ -5,7 +5,7 @@ description: >-
 icon: user-robot-xmarks
 ---
 
-# Custom Bot Name and Avatar
+# Bot Personalizer: Change ClashPerk's Avatar and Nickname
 
 Give ClashPerk a look that matches your server's theme. **Quick Customize** changes its avatar and nickname in your server, with no technical steps. Members who already have a **full custom bot** can keep running it with their own Discord bot token.
 
