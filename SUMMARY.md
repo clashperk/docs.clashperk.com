@@ -10,6 +10,8 @@
 
 ## Features
 
+* [Clan, War and Capital Logs](features/logs.md "Logs")
+* [War, Raid and Clan Games Reminders](features/reminders.md "Reminders")
 * [CWL and War Rosters](features/rosters/README.md "Rosters")
   * [Create, Edit, Delete and Clone Rosters](features/rosters/create-edit-delete-and-clone-rosters.md "Manage Rosters")
   * [Button](features/rosters/button.md)
@@ -17,18 +19,16 @@
   * [List Rosters and Groups](features/rosters/list-rosters-and-groups.md)
   * [Managing Groups](features/rosters/managing-groups.md)
   * [Exporting Rosters](features/rosters/exporting-rosters.md)
-* [Custom Bot Name and Avatar](features/bot-personalizer.md "Custom Bot")
-* [Flags (Ban/Strike)](features/flags-ban-strike.md "Flags")
 * [Auto Roles for Clan Role, Town Hall and League](features/auto-role.md "Auto Roles")
-* [Clan, War and Capital Logs](features/logs.md "Logs")
-* [War, Raid and Clan Games Reminders](features/reminders.md "Reminders")
+* [Flags (Ban/Strike)](features/flags-ban-strike.md "Flags")
+* [Ticket System](features/tickets.md "Tickets")
+* [Giveaways](features/giveaways.md)
 * [Nickname](features/nickname.md)
-* [Discord Events](features/discord-events.md)
 * [Clan Categories](features/clan-categories.md)
 * [Clan Alias](features/clan-alias.md)
-* [Giveaways](features/giveaways.md)
-* [Ticket System](features/tickets.md "Tickets")
 * [Link Parsing](features/link-parsing.md)
+* [Discord Events](features/discord-events.md)
+* [Custom Bot Name and Avatar](features/bot-personalizer.md "Custom Bot")
 
 ## Others
 
