@@ -22,7 +22,7 @@ New here? Start with [Getting set up](overview/getting-set-up.md), then [link yo
 | [**Support Discord**](https://discord.clashperk.com) | Ask questions, report bugs, and get help from the team. |
 | [**r/clashperk on Reddit**](https://www.reddit.com/r/clashperk/) | Ask questions, share your server setup, and suggest features. |
 | [**@clashperk on X**](https://x.com/clashperk) | News and updates about the bot. |
-| [**Status Page**](https://status.clashperk.com) | Live status of the bot and its services. |
+| [**ClashPerk Status**](https://status.clashperk.com) | Live status of the bot and its services. |
 
 ## Quick Links
 

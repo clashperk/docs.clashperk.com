@@ -58,7 +58,7 @@ Linked accounts connect a Discord user to their Clash of Clans accounts.
 ### Changes and support
 
 * We announce breaking changes and changes to these rules in the Support Discord.
-* There is no uptime guarantee. See [status.clashperk.com](https://status.clashperk.com) for outages.
+* There is no uptime guarantee. See [ClashPerk Status](https://status.clashperk.com) for outages.
 
 ### Enforcement
 
