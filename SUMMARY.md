@@ -28,7 +28,7 @@
 * [Clan Alias](features/clan-alias.md)
 * [Link Parsing](features/link-parsing.md)
 * [Discord Events](features/discord-events.md)
-* [Bot Personalizer: Change ClashPerk's Avatar and Nickname](features/bot-personalizer.md "Bot Personalizer")
+* [Bot Personalizer: Change ClashPerk's Profile in Your Server](features/bot-personalizer.md "Bot Personalizer")
 
 ## Others
 

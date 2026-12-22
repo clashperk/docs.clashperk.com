@@ -1,27 +1,27 @@
 ---
 description: >-
-  Give ClashPerk your own nickname and avatar on your Discord server with Quick
-  Customize. No token or setup needed.
+  Give ClashPerk its own avatar, nickname, banner and bio on your Discord server
+  with Profile Customization. No token or setup needed.
 icon: user-robot-xmarks
 ---
 
-# Bot Personalizer: Change ClashPerk's Avatar and Nickname
+# Bot Personalizer: Change ClashPerk's Profile in Your Server
 
-Give ClashPerk a look that matches your server's theme. **Quick Customize** changes its avatar and nickname in your server, with no technical steps. Members who already have a **full custom bot** can keep running it with their own Discord bot token.
+Give ClashPerk a look that matches your server's theme. **Profile Customization** changes its avatar, nickname, banner and bio in your server, with no technical steps. Members who already have a **full custom bot** can keep running it with their own Discord bot token.
 
 {% hint style="info" %}
-**Subscription Required:** Quick Customize needs an active [Gold tier Patreon subscription](https://www.patreon.com/clashperk) or a [Lifetime subscription](https://buymeacoffee.com/clashperk).
+**Subscription Required:** Profile Customization needs an active [Gold tier Patreon subscription](https://www.patreon.com/clashperk) or a [Lifetime subscription](https://buymeacoffee.com/clashperk).
 {% endhint %}
 
 ***
 
-## Quick Customize (No Token Required)
+## Profile Customization (No Token Required)
 
 Don't want to deal with the Discord Developer Portal? No problem. You can still give ClashPerk a personalized look on your server without creating a custom bot.
 
 1. Run the `/bot-personalizer` command in your server.
-2. Click the **Quick Customize** button.
-3. A modal will appear — upload an avatar image and enter a nickname (both are required).
+2. Click the **Profile Customization** button.
+3. A modal will appear. Upload an avatar and enter a nickname (both required). You can also add a banner and a bio.
 4. Submit the modal and the changes will apply instantly.
 
 **Avatar requirements:** PNG, GIF, JPG, or WEBP | 1024×1024 (1:1 aspect ratio) | Max 10MB
@@ -33,7 +33,7 @@ This approach keeps things simple — no bot token, no emoji servers, and no tec
 ## Full Custom Bot Setup (Token Required)
 
 {% hint style="warning" %}
-**No longer offered to new members.** The full custom bot setup is only open to members who already have it. New Gold and Lifetime members can use Quick Customize.
+**No longer offered to new members.** The full custom bot setup is only open to members who already have it. New Gold and Lifetime members can use Profile Customization.
 {% endhint %}
 
 For a completely branded experience — your own bot name, avatar, and presence — you can connect a custom Discord bot using a token. This setup also requires inviting your bot to our 14 custom emoji servers so that game icons display correctly.
