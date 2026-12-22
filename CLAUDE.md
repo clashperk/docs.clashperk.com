@@ -31,6 +31,7 @@ This fetches `commands_export.json` from the bot repo (`clashperk/clashperk-bot`
 - **`others/`** — Admin features (bot manager, whitelist, autocomplete)
 - **`others/commands/`** — Auto-generated command reference (do not edit manually)
 - **`.gitbook/assets/`** — Images and icons used in pages
+- **`developers/`** — The Developers section (docs.clashperk.com/developers), its own GitBook space synced from this folder with its own `SUMMARY.md`. Its API reference pages come from the OpenAPI spec at api.clashperk.com/docs/json, so only the written pages live here. Keep it out of the root `SUMMARY.md`
 
 ## GitBook Conventions
 
