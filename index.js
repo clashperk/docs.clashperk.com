@@ -90,7 +90,7 @@ const link = (from, to) => path.relative(path.dirname(from), to);
 
 const guideTitles = () => {
   const titles = {};
-  for (const [, label, file] of fs.readFileSync(rootSummary, "utf8").matchAll(/\[([^\]]+)\]\(([^)]+\.md)\)/g)) {
+  for (const [, label, file] of fs.readFileSync(rootSummary, "utf8").matchAll(/\[([^\]]+)\]\(([^)\s]+\.md)(?: "[^"]*")?\)/g)) {
     titles[file] = label;
   }
   return titles;

@@ -1,33 +1,33 @@
 # Table of contents
 
-* [ClashPerk Bot Guide for Clash of Clans](README.md)
-* [ClashPerk FAQ](faq.md)
+* [ClashPerk Bot Guide for Clash of Clans](README.md "Introduction")
+* [ClashPerk FAQ](faq.md "FAQ")
 
 ## Overview
 
-* [How to Set Up ClashPerk on Discord](overview/getting-set-up.md)
-* [Link and Verify Clash of Clans Accounts](overview/link-account.md)
+* [How to Set Up ClashPerk on Discord](overview/getting-set-up.md "Set Up ClashPerk")
+* [Link and Verify Clash of Clans Accounts](overview/link-account.md "Link Accounts")
 
 ## Features
 
-* [CWL and War Rosters](features/rosters/README.md)
-  * [Create, Edit, Delete and Clone Rosters](features/rosters/create-edit-delete-and-clone-rosters.md)
+* [CWL and War Rosters](features/rosters/README.md "Rosters")
+  * [Create, Edit, Delete and Clone Rosters](features/rosters/create-edit-delete-and-clone-rosters.md "Manage Rosters")
   * [Button](features/rosters/button.md)
   * [Roster Ping](features/rosters/roster-ping.md)
   * [List Rosters and Groups](features/rosters/list-rosters-and-groups.md)
   * [Managing Groups](features/rosters/managing-groups.md)
   * [Exporting Rosters](features/rosters/exporting-rosters.md)
-* [Custom Bot Name and Avatar](features/bot-personalizer.md)
-* [Flags (Ban/Strike)](features/flags-ban-strike.md)
-* [Auto Roles for Clan Role, Town Hall and League](features/auto-role.md)
-* [Clan, War and Capital Logs](features/logs.md)
-* [War, Raid and Clan Games Reminders](features/reminders.md)
+* [Custom Bot Name and Avatar](features/bot-personalizer.md "Custom Bot")
+* [Flags (Ban/Strike)](features/flags-ban-strike.md "Flags")
+* [Auto Roles for Clan Role, Town Hall and League](features/auto-role.md "Auto Roles")
+* [Clan, War and Capital Logs](features/logs.md "Logs")
+* [War, Raid and Clan Games Reminders](features/reminders.md "Reminders")
 * [Nickname](features/nickname.md)
 * [Discord Events](features/discord-events.md)
 * [Clan Categories](features/clan-categories.md)
 * [Clan Alias](features/clan-alias.md)
 * [Giveaways](features/giveaways.md)
-* [Ticket System](features/tickets.md)
+* [Ticket System](features/tickets.md "Tickets")
 * [Link Parsing](features/link-parsing.md)
 
 ## Others
