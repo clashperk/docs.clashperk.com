@@ -1,13 +1,13 @@
 ---
 description: >-
-  Give ClashPerk your own nickname and avatar on your Discord server with Profile
-  Customization. No token or setup needed.
+  Give ClashPerk its own avatar, nickname, banner and bio on your Discord server
+  with Profile Customization. No token or setup needed.
 icon: user-robot-xmarks
 ---
 
-# Bot Personalizer: Change ClashPerk's Avatar and Nickname
+# Bot Personalizer: Change ClashPerk's Profile in Your Server
 
-Give ClashPerk a look that matches your server's theme. **Profile Customization** changes its avatar and nickname in your server, with no technical steps. Members who already have a **full custom bot** can keep running it with their own Discord bot token.
+Give ClashPerk a look that matches your server's theme. **Profile Customization** changes its avatar, nickname, banner and bio in your server, with no technical steps. Members who already have a **full custom bot** can keep running it with their own Discord bot token.
 
 {% hint style="info" %}
 **Subscription Required:** Profile Customization needs an active [Gold tier Patreon subscription](https://www.patreon.com/clashperk) or a [Lifetime subscription](https://buymeacoffee.com/clashperk).
@@ -21,7 +21,7 @@ Don't want to deal with the Discord Developer Portal? No problem. You can still 
 
 1. Run the `/bot-personalizer` command in your server.
 2. Click the **Profile Customization** button.
-3. A modal will appear — upload an avatar image and enter a nickname (both are required).
+3. A modal will appear. Upload an avatar and enter a nickname (both required). You can also add a banner and a bio.
 4. Submit the modal and the changes will apply instantly.
 
 **Avatar requirements:** PNG, GIF, JPG, or WEBP | 1024×1024 (1:1 aspect ratio) | Max 10MB
