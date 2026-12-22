@@ -211,7 +211,7 @@
 * [Support Discord](https://discord.clashperk.com)
 * [ClashPerk on Reddit](https://www.reddit.com/r/clashperk/)
 * [ClashPerk on X](https://x.com/clashperk)
-* [Status Page](https://status.clashperk.com)
+* [ClashPerk Status](https://status.clashperk.com)
 
 ## Policies
 

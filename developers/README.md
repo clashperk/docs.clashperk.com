@@ -78,7 +78,7 @@ Some routes serve the ClashPerk dashboard. An API token gets `403` on them.
 
 ### Status
 
-There is no uptime guarantee. See [status.clashperk.com](https://status.clashperk.com) for outages.
+There is no uptime guarantee. See [ClashPerk Status](https://status.clashperk.com) for outages.
 
 ### Download the spec
 
