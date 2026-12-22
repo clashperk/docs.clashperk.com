@@ -13,11 +13,11 @@ description: >-
 https://api.clashperk.com/v1
 ```
 
-We announce breaking changes in the [support server](https://discord.clashperk.com).
+We announce breaking changes in the [Support Discord](https://discord.clashperk.com).
 
 ### Get access
 
-Access is by approval. Ask in the [support server](https://discord.clashperk.com) and tell us:
+Access is by approval. Ask in the [Support Discord](https://discord.clashperk.com) and tell us:
 
 * what you're building
 * which data you need
