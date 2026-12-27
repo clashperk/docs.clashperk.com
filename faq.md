@@ -32,9 +32,9 @@ It starts with `#` and uses only the characters `0 2 8 9 P Y L Q G R J C U V`. T
 
 In the game, open your profile and tap the war preference toggle to switch between **In** and **Out**. ClashPerk can post every change to a channel with the war preference log (see [Clan, War and Capital Logs](features/logs.md)).
 
-## Why does `/members` show `---` instead of a time for war preference?
+## Why does /members show --- instead of a time for war preference?
 
-The **War Preference** view of `/members` shows how long ago each member switched to **In** or **Out**. ClashPerk only knows that time when it saw the switch happen, and it looks back 90 days.
+The **War Preference** view of <mark style="color:blue;">**/members**</mark> shows how long ago each member switched to **In** or **Out**. ClashPerk only knows that time when it saw the switch happen, and it looks back 90 days.
 
 `---` means ClashPerk hasn't seen that member switch to their current preference in the last 90 days. They may have set it longer ago, or before ClashPerk started tracking them or the clan. It isn't a bug. The time shows up after their next switch.
 
