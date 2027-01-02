@@ -11,7 +11,7 @@ Reminders automatically notify members in a Discord channel when there is limite
 
 Supported event types:
 
-* **Clan Wars** — ping members who haven't used all attacks before war ends
+* **Clan Wars** — ping members who haven't used all attacks before war ends. Covers regular wars, friendly wars and CWL
 * **Capital Raids** — ping members who haven't used all raid attacks before the weekend closes
 * **Clan Games** — ping members who haven't reached a points threshold before clan games ends
 
@@ -40,6 +40,31 @@ You can create multiple reminders for the same event at different durations (e.g
 
 At `0h`, `24h`, and `48h` the participant list is hidden automatically — only your custom message is sent.
 {% endhint %}
+
+***
+
+### Choose the Wars and Members
+
+After you run the command for `Clan Wars`, a menu lets you narrow the reminder down before you save it:
+
+* **War types:** Normal, Friendly and CWL. All three are on by default. In CWL, the reminder goes out for every round your clan plays.
+* **Attacks remaining:** only members with 1 or 2 attacks left, or skip the reminder once your clan reaches 100% destruction.
+* **Message only:** send your message without listing or pinging anyone.
+* **Town Halls and clan roles:** only the members you pick.
+
+***
+
+### Who Gets Pinged
+
+ClashPerk pings the Discord user [linked](../overview/link-account.md) to each account on the list. Accounts without a link are still listed by name, but nobody is pinged for them.
+
+**Mentions in your message**
+
+| You write | What happens |
+|-----------|--------------|
+| `@user` | Pings them. With [ping exclusion](#ping-exclusion-optin-optout) on for that event, only if they are on the reminder's list and not excluded |
+| `@role` | Pings the role only in **Clan Wars** reminders that don't list members: **Message only**, `exclude_participant_list`, or the `0h`, `24h` and `48h` durations. In every other reminder the role is shown, but nobody is pinged |
+| `@everyone` and `@here` | Never ping |
 
 ***
 
@@ -82,4 +107,15 @@ Controls which members receive reminder pings. You can assign a role per event t
 * **OptIn** — only members with the assigned role are pinged
 * **OptOut** — all members are pinged *except* those with the assigned role
 
-This lets members or leadership control who gets notified without editing each reminder individually.
+**Set it up**
+
+1. Create a Discord role, like `War Pings`, and give it to the right members.
+2. Run <mark style="color:blue;">**/reminders config**</mark> and pick the role for Clan Wars, Capital Raids or Clan Games.
+3. Use the button to switch between OptIn and OptOut, then press **Done**.
+
+* An event without a role pings everyone as usual.
+* The role decides who gets pinged, not who is listed. Members you leave out still show in the reminder by name.
+* ClashPerk follows the role as members get it or lose it, so you only set this up once.
+* Clan Wars reminders that don't list members skip these rules.
+
+To turn it off for every event, use the `reminder_ping_exclusion` option of the same command.

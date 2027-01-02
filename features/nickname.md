@@ -72,6 +72,16 @@ For members with several linked accounts, choose which account the nickname is b
 
 <mark style="color:blue;">**/nickname config**</mark> <mark style="color:purple;">**account\_preference\_for\_naming:**</mark> `Default Account / Best Account / Default or Best Account`
 
+| Choice | Account used |
+|--------|--------------|
+| `Default Account` | The member's default account, even if it isn't in your clans |
+| `Best Account` | The highest Town Hall among their accounts in your clans. If two are equal, the one with more total hero levels |
+| `Default or Best Account` | Their default account if it's in your clans, otherwise their best account. This is what ClashPerk uses until you change it |
+
+If none of their accounts are in your clans, the default account is used for all three choices.
+
+The default account is the first one a member linked. To change it, link the account again with the `is_default` option of <mark style="color:blue;">**/link create**</mark>.
+
 ***
 
 ### Auto Updates

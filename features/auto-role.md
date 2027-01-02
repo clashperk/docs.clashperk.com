@@ -15,6 +15,18 @@ Roles will be given based on the in-game clan role. `/autorole clan-roles` is a 
 
 <mark style="color:blue;">**/autorole clan-roles**</mark> <mark style="color:purple;">**clans:**</mark> [`#CLAN_TAG`](#user-content-fn-1)[^1] <mark style="color:purple;">**leader\_role:**</mark> `@role` <mark style="color:purple;">**co\_leader\_role:**</mark> `@role` <mark style="color:purple;">**elder\_role:**</mark> `@role` <mark style="color:purple;">**member\_role:**</mark> `@role` <mark style="color:purple;">**everyone\_role:**</mark> `@role` <mark style="color:purple;">**only\_verified:**</mark> [`True/False`](#user-content-fn-2)[^2]
 
+**Several clans**
+
+* Roles are saved for each clan. Pick several clans in one command to give them the same roles, or run the command once per clan to give each its own.
+* Options you leave out keep the role they already had.
+* `everyone_role` goes to every member of the clan, on top of their Leader, Co-Leader, Elder or Member role.
+
+**Several linked accounts**
+
+* In one clan, only the highest role counts. Someone with a Co-Leader and a Member account there gets the Co-Leader role, not both.
+* In different clans, each clan gives its own role. An Elder account in one clan and a Leader account in another give both roles.
+* If you didn't set a role for their highest rank, the next rank they hold in that clan is used. With none set, they get only `everyone_role`.
+
 ***
 
 ### Town Hall Roles
@@ -23,7 +35,9 @@ Roles will be given based on Town Hall levels. There's one option per level, fro
 
 <mark style="color:blue;">**/autorole town-hall**</mark> <mark style="color:purple;">**th\_17:**</mark> `@TH17` <mark style="color:purple;">**th\_18:**</mark> `@TH18` <mark style="color:purple;">**th\_19:**</mark> `@TH19` <mark style="color:purple;">**allow\_non\_family\_accounts:**</mark> `True/False`
 
-Set <mark style="color:purple;">**allow\_non\_family\_accounts**</mark> to `True` to also give roles for linked accounts that aren't in your clans.
+**Several linked accounts:** a member gets the Town Hall role of every linked account, not only the highest. With a TH18 and a TH16 account, they get both roles. To show a single Town Hall, leave these roles out and put it in the [nickname](nickname.md) instead.
+
+**Members outside your clans:** a member needs at least one linked account in your clans. Once they have one, all their linked accounts count, including the ones in other clans. Set <mark style="color:purple;">**allow\_non\_family\_accounts**</mark> to `True` to also give roles to members with no account in your clans. Builder Hall roles work the same way.
 
 ***
 

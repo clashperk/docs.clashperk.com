@@ -32,6 +32,15 @@ It starts with `#` and uses only the characters `0 2 8 9 P Y L Q G R J C U V`. T
 
 In the game, open your profile and tap the war preference toggle to switch between **In** and **Out**. ClashPerk can post every change to a channel with the war preference log (see [Clan, War and Capital Logs](features/logs.md)).
 
+## How do I see who still has attacks left?
+
+Run <mark style="color:blue;">**/remaining**</mark> with your clan to see who still has attacks left in the current war, or who missed them once it ends.
+
+* **One member:** pick a `user` or `player` and a `type`: War Attacks, Capital Raids, Clan Games or Legend Attacks.
+* **An older war:** add its `war_id`. It's the number next to each war in <mark style="color:blue;">**/warlog**</mark>.
+
+Your clan's war log must be public, except in CWL.
+
 ## How does last seen work?
 
 Due to API limitations, the bot can't directly see who is online or recently active. Instead, we estimate a player's last-seen time based on the following activities. These give us a rough idea of when someone was last active in the clan.
