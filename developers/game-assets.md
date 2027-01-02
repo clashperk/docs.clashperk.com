@@ -9,7 +9,7 @@ tags:
 
 # Game Assets
 
-Everything is served from `https://assets.clashperk.com`. You don't need a passkey, and the files load from any website.
+Everything is served from `https://assets.clashperk.com`. You don't need an API account, and the files load from any website.
 
 ### Data files
 
