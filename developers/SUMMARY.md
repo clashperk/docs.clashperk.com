@@ -22,7 +22,6 @@
 ## Resources
 
 * [Swagger UI](https://api.clashperk.com/docs)
-* [OpenAPI Spec](https://api.clashperk.com/docs/json)
 * [clashofclans.js](https://clashofclans.js.org)
 * [ClashPerk Status](https://status.clashperk.com)
 * [Support Discord](https://discord.clashperk.com)
