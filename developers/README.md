@@ -23,16 +23,16 @@ Access is by approval. Ask in the [Support Discord](https://discord.clashperk.co
 * which data you need
 * which Discord servers it's for
 
-You get a passkey. Your access covers only the data and the Discord servers your project needs. Read the [API usage policy](api-usage-policy.md) before you start.
+You get a password. Your access covers only the data and the Discord servers your project needs. Read the [API usage policy](api-usage-policy.md) before you start.
 
 ### Authenticate
 
-Trade your passkey for an access token at `POST /auth/login`:
+Trade your password for an access token at `POST /auth/login`:
 
 ```bash
 curl -X POST https://api.clashperk.com/v1/auth/login \
   -H "Content-Type: application/json" \
-  -d '{"passKey": "YOUR_PASSKEY"}'
+  -d '{"password": "YOUR_PASSWORD"}'
 ```
 
 ```json
@@ -64,7 +64,7 @@ Errors come with an HTTP status and an error code:
 
 ```json
 {
-  "code": "INVALID_PASSKEY",
+  "code": "INVALID_PASSWORD",
   "message": "Unauthorized",
   "statusCode": 401,
   "method": "POST",
