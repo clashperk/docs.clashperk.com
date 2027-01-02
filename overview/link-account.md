@@ -1,6 +1,6 @@
 ---
 description: >-
-  Link up to 25 Clash of Clans accounts to Discord with /link create. Verify one
+  Link up to 25 Clash of Clans accounts to Discord with /link create, and more
   with /verify and the API token from the game's settings.
 icon: link
 ---
@@ -19,7 +19,7 @@ Clan tags use the same characters.
 
 {% tabs %}
 {% tab title="LINK PLAYER" %}
-You can link up to 25 villages to your Discord user account.
+You can link up to 25 villages to your Discord user account. Past 25, you can still add an account by verifying it with <mark style="color:blue;">**/verify**</mark>. Unlinking one also makes room.
 
 <mark style="color:blue;">**/link create**</mark> <mark style="color:purple;">**player\_tag:**</mark> `#PLAYER_TAG`
 
