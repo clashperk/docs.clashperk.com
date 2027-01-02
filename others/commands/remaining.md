@@ -6,10 +6,6 @@ description: "Shows remaining or missed war hits of a clan. Options for /remaini
 
 Shows remaining or missed war hits of a clan.
 
-{% hint style="info" %}
-For setup steps and examples, read [War Checks and Remaining Attacks](../../features/war-checks.md).
-{% endhint %}
-
 ## Options
 
 | Name | Type | Description |

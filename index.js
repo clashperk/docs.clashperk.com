@@ -42,7 +42,6 @@ const GUIDES = {
   giveaway: "features/giveaways.md",
   link: "overview/link-account.md",
   nickname: "features/nickname.md",
-  remaining: "features/war-checks.md",
   reminders: "features/reminders.md",
   roster: "features/rosters/README.md",
   ticket: "features/tickets.md",

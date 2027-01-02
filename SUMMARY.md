@@ -12,7 +12,6 @@
 
 * [Clan, War and Capital Logs](features/logs.md "Logs")
 * [War, Raid and Clan Games Reminders](features/reminders.md "Reminders")
-* [War Checks and Remaining Attacks](features/war-checks.md "War Checks")
 * [CWL and War Rosters](features/rosters/README.md "Rosters")
   * [Create, Edit, Delete and Clone Rosters](features/rosters/create-edit-delete-and-clone-rosters.md "Manage Rosters")
   * [Button](features/rosters/button.md)
