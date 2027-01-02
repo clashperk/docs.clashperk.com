@@ -2,6 +2,9 @@
 description: >-
   Clash of Clans images and game data, hosted by ClashPerk and free to use in
   your own project with credit.
+tags:
+  - tag: new
+    primary: true
 ---
 
 # Game Assets
@@ -10,11 +13,12 @@ Everything is served from `https://assets.clashperk.com`. You don't need a passk
 
 ### Data files
 
-| File | What's in it |
-| --- | --- |
-| [`raw.min.json`](https://assets.clashperk.com/raw.min.json) | All game data: buildings, traps, units, skins, leagues and more, with upgrade costs, times and stats |
-| [`units.min.json`](https://assets.clashperk.com/units.min.json) | Only troops, spells, heroes, pets and equipment |
-| [`translations.min.json`](https://assets.clashperk.com/translations.min.json) | Names and descriptions in the game's languages |
+| File | Minified | What's in it |
+| --- | --- | --- |
+| [`raw.json`](https://assets.clashperk.com/raw.json) | [`raw.min.json`](https://assets.clashperk.com/raw.min.json) | All game data: buildings, traps, units, skins, leagues and more, with upgrade costs, times and stats |
+| [`units.json`](https://assets.clashperk.com/units.json) | [`units.min.json`](https://assets.clashperk.com/units.min.json) | Only troops, spells, heroes, pets and equipment |
+| [`translations.json`](https://assets.clashperk.com/translations.json) | [`translations.min.json`](https://assets.clashperk.com/translations.min.json) | Names and descriptions in the game's languages |
+| [`deeplinks.json`](https://assets.clashperk.com/deeplinks.json) | [`deeplinks.min.json`](https://assets.clashperk.com/deeplinks.min.json) | Links that open a screen in the game, like a player profile or the shop, with their parameters |
 
 ### Find an image
 
