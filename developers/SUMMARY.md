@@ -11,7 +11,7 @@
   props:
     models: false
     downloadLink: false
-    grouping: by-tag
+    grouping: by-operation
   dependencies:
     spec:
       ref:
