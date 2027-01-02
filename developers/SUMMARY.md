@@ -2,6 +2,7 @@
 
 * [Introduction](README.md)
 * [API Usage Policy](api-usage-policy.md)
+* [Game Assets](game-assets.md)
 
 ## API reference <a href="#api" id="api"></a>
 
@@ -21,6 +22,7 @@
 ## Resources
 
 * [Swagger](https://api.clashperk.com/docs)
+* [clashofclans.js](https://clashofclans.js.org)
 * [ClashPerk Status](https://status.clashperk.com)
 * [Support Discord](https://discord.clashperk.com)
 * [Clash of Clans API](https://developer.clashofclans.com)

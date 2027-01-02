@@ -1,0 +1,72 @@
+---
+description: >-
+  Clash of Clans images and game data, hosted by ClashPerk and free to use in
+  your own project with credit.
+---
+
+# Game Assets
+
+Everything is served from `https://assets.clashperk.com`. You don't need a passkey, and the files load from any website.
+
+### Data files
+
+| File | What's in it |
+| --- | --- |
+| [`raw.min.json`](https://assets.clashperk.com/raw.min.json) | All game data: buildings, traps, units, skins, leagues and more, with upgrade costs, times and stats |
+| [`units.min.json`](https://assets.clashperk.com/units.min.json) | Only troops, spells, heroes, pets and equipment |
+| [`translations.min.json`](https://assets.clashperk.com/translations.min.json) | Names and descriptions in the game's languages |
+
+### Find an image
+
+Most items have a `slug`. Add it to the base URL to get the image:
+
+```javascript
+const ASSETS = 'https://assets.clashperk.com';
+
+const response = await fetch(`${ASSETS}/units.min.json`);
+const units = await response.json();
+
+const queen = units.heroes.find((hero) => hero.name === 'Archer Queen');
+const icon = `${ASSETS}/${queen.slug}`;
+// https://assets.clashperk.com/heroes/archer_queen/icon.webp
+```
+
+* Use the `slug` instead of building the path from a name, because some items share a name.
+* Buildings and traps have one image for each level, so their `slug` is on each entry in `levels`.
+* Troops, heroes, pets and guardians also have an `artwork` path for the full-size picture.
+* A `slug` or `artwork` can be `null` when there is no image.
+
+### Examples
+
+| Type | Image | Path |
+| --- | --- | --- |
+| Troop | <img src="https://assets.clashperk.com/troops/barbarian/icon.webp" alt="Barbarian" height="48"> | `troops/barbarian/icon.webp` |
+| Hero | <img src="https://assets.clashperk.com/heroes/archer_queen/icon.webp" alt="Archer Queen" height="48"> | `heroes/archer_queen/icon.webp` |
+| Pet | <img src="https://assets.clashperk.com/pets/lassi/icon.webp" alt="L.A.S.S.I" height="48"> | `pets/lassi/icon.webp` |
+| Spell | <img src="https://assets.clashperk.com/spells/rage_spell.webp" alt="Rage Spell" height="48"> | `spells/rage_spell.webp` |
+| Equipment | <img src="https://assets.clashperk.com/equipment/barbarian_puppet.webp" alt="Barbarian Puppet" height="48"> | `equipment/barbarian_puppet.webp` |
+| Building | <img src="https://assets.clashperk.com/buildings/home_village/army_camp/level_1.webp" alt="Army Camp" height="48"> | `buildings/home_village/army_camp/level_1.webp` |
+| War league | <img src="https://assets.clashperk.com/war_leagues/bronze_league_iii.webp" alt="Bronze League III" height="48"> | `war_leagues/bronze_league_iii.webp` |
+
+### Translations
+
+Each item has a `tid`. Look it up in `translations.min.json` and pick a language:
+
+```javascript
+const response = await fetch(`${ASSETS}/translations.min.json`);
+const translations = await response.json();
+
+translations[queen.tid].DE; // German name
+```
+
+### Updates
+
+The files change after game updates. Paths and fields can change too, and we announce breaking changes in the [Support Discord](https://discord.clashperk.com).
+
+The `fingerprint` at the top of `raw.min.json` and `units.min.json` is the game version the data came from.
+
+### Rules
+
+* Credit ClashPerk with a link to [clashperk.com](https://clashperk.com).
+* Keep a copy of the data files on your side instead of fetching them for every request.
+* The images and game data belong to Supercell. Follow its [Fan Content Policy](https://supercell.com/en/fan-content-policy/) and show this notice: "This material is unofficial and is not endorsed by Supercell."
