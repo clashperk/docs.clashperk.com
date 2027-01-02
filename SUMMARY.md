@@ -206,7 +206,7 @@
 
 ## Links
 
-* [ClashPerk Bot Website](https://clashperk.com)
+* [ClashPerk Website](https://clashperk.com)
 * [ClashPerk Dashboard](https://app.clashperk.com)
 * [Clash of Clans Wiki](https://wiki.clashperk.com)
 * [Support Discord](https://discord.clashperk.com)
