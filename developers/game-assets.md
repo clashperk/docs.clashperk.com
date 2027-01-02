@@ -72,5 +72,4 @@ The `fingerprint` at the top of `raw.min.json` and `units.min.json` is the game 
 ### Rules
 
 * Credit ClashPerk with a link to [clashperk.com](https://clashperk.com).
-* Keep a copy of the data files on your side instead of fetching them for every request.
 * The images and game data belong to Supercell. Follow its [Fan Content Policy](https://supercell.com/en/fan-content-policy/) and show this notice: "This material is unofficial and is not endorsed by Supercell."
