@@ -26,5 +26,6 @@
 * [ClashPerk Status](https://status.clashperk.com)
 * [Support Discord](https://discord.clashperk.com)
 * [Clash of Clans API](https://developer.clashofclans.com)
+* [Supercell Fan Kit](https://fankit.supercell.com)
 * [Terms of Service](https://clashperk.com/terms)
 * [Privacy Policy](https://clashperk.com/privacy)
