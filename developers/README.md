@@ -82,4 +82,4 @@ There is no uptime guarantee. See [ClashPerk Status](https://status.clashperk.co
 
 ### Download the spec
 
-The OpenAPI spec is at [api.clashperk.com/docs/json](https://api.clashperk.com/docs/json). Use it to generate a client in your language.
+The OpenAPI spec is at [api.clashperk.com/openapi.json](https://api.clashperk.com/openapi.json). Use it to generate a client in your language.
