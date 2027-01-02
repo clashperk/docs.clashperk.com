@@ -1,3 +1,4 @@
-new:
+- tag: new
   label: New
-  color: blue
+  icon: sparkles
+  color: $primary
